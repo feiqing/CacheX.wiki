@@ -41,7 +41,7 @@ public AuthorFeed getAuthorFeed(@CacheKey(prefix = "feedId:") Long feedId) {
 > 这样, 在调用`getAuthorFeed()`方法之前, 就会去先查询一把缓存, 如果缓存命中, 则直接将结果返回. 如果不命中, 再去执行方法并将结果缓存后返回.
 如: 以`123`为参数调用`getAuthorFeed()`方法: `CacheManageAspect`就会拼装出`feedId:123`这个Key, 去`feedcenter`这个namespace中查询.
 
-- `namespace`需要写在http://redis.vdian.net/ (日常: http://redis.daily.vdian.net/) 申请.
+- ~~`namespace`需要写在http://redis.vdian.net/ (日常: http://redis.daily.vdian.net/) 申请(微店内部).~~
 
 ---
 ### 缓存失效
