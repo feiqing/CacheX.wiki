@@ -77,7 +77,7 @@ public @interface Cached {
 
 属性 | 描述
 ------- | -------
-`namespace` | 填写在http://redis.vdian.net/ (日常: http://redis.daily.vdian.net/) 申请得到的`namespace` (必填)
+`namespace` | ~~填写在http://redis.vdian.net/ (日常: http://redis.daily.vdian.net/) 申请得到的`namespace` (必填)~~
 `expireTime` | 缓存过期时间, 单位为**秒**. 在`CacheExpireTime`接口中定义了一些推荐值, 也可自定义 (选填, 默认永不过期)
 `keySeparator` | 如果一个Key由多部分构成, 可由`keySeparator`对其进行连接, 详见`keySeparator`示例 (选填: 默认为`":"`) |
 
